@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+}
+
+header {
+  background: #000;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+}
+
+.logo-text {
+  color: #ff5722;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.logo-icon {
+  font-size: 20px;
+}
+  
+  nav {
+    display: flex;
+    gap: 20px;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .btn-doe {
+    background: #f94f1d;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+  
+  main {
+    display: flex;
+    height: 100vh;
+  }
+  
+  .left-panel {
+    flex: 1;
+    background-image: url('background-pattern.png'); /* Substituir pela imagem real */
+    background-size: cover;
+  }
+  
+  .form-container {
+    flex: 1;
+    padding: 40px;
+    background: #dcd6cc;
+    position: relative;
+  }
+  
+  .form-container h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  
+  .form-container p {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  form label {
+    margin-top: 10px;
+    margin-bottom: 4px;
+    font-weight: 500;
+  }
+  
+  form input {
+    padding: 8px;
+    border: 1px solid #888;
+  }
+  
+  .submit-container {
+    margin-top: 20px;
+  }
+  
+  form button {
+    background: #f94f1d;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    width: 100px;
+    font-weight: bold;
+  }
+  
+  .social-icons {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .social-icons img {
+    width: 30px;
+  }
+  

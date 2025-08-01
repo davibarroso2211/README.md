@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background-color: #000;
+    height: 100px;
+
+    color: white;
+  }
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    border-bottom: 1px solid #fff;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo h1 {
+    font-size: 20px;
+    font-weight: normal;
+  }
+  
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav .doe-agora {
+    background-color: #e4460c;
+    padding: 10px 15px;
+    border-radius: 4px;
+    color: white;
+  }
+  
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    position: relative;
+  }
+  
+  .login-container {
+    border: 2px solid white;
+    padding: 40px 30px;
+    width: 320px;
+    text-align: center;
+    position: relative;
+  }
+  
+  .user-icon {
+    background-color: #d9d9d9;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    font-size: 60px;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -60px;
+    left: calc(50% - 60px);
+    
+  }
+  
+  form {
+    margin-top: 100px;
+  
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  input {
+    padding: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+  }
+  
+  button {
+    padding: 10px;
+    background-color: #d9d9d9;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .social-icons {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  

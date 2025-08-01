@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+    color: #111;
+  }
+  
+  header {
+    background-color: #000;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+  }
+  
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff5722;
+  }
+  
+  nav a {
+    margin: 0 10px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  .doe-agora {
+    background-color: #ff5722;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  main {
+    padding: 30px;
+  }
+  
+  .intro h1 {
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.2;
+  }
+  
+  .intro h1 span {
+    display: block;
+    font-size: 40px;
+  }
+  
+  .intro .descricao {
+    margin-top: 10px;
+    max-width: 600px;
+    font-size: 16px;
+  }
+  
+  .ajude {
+    background-color: #111;
+    color: white;
+    padding: 30px;
+    margin-top: 20px;
+  }
+  
+  .ajude h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .ajude .maria {
+    color: #ff5722;
+  }
+  
+  .ajude ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+  }
+  
+  .ajude ul li {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 5px 0;
+  }
+  
+  .info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+  }
+  
+  .info h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  
+  footer {
+    margin-top: 40px;
+    text-align: right;
+    padding: 20px;
+  }
+  
+  .social img {
+    width: 24px;
+    margin-left: 10px;
+  }
+  
